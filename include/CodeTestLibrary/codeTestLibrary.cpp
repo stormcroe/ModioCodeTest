@@ -1,6 +1,7 @@
-#include <iostream>
+#include "codeTestLibrary.h"
 
-void say_hello(){
-    std::cout << "Hello, from CodeTestLibrary!\n";
+void CodeTestLibrary::asyncFunction(std::function<void(int)> callback, int x)
+{
+    // after 10 seconds
+    callback(x);
 }
-

@@ -1,6 +1,7 @@
 #include <iostream>
 #include <vector>
 #include <string>
+#include <future>
 
 #include <codeTestLibrary.h>
 
@@ -15,4 +16,11 @@ int main()
         cout << word << " ";
     }
     cout << endl;
+
+    auto callback = [](int x){
+        cout << "input to the function is: " << x << endl;
+    };
+    int input = 20;
+
+    CodeTestLibrary::asyncFunction(callback, input);
 }
